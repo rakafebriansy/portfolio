@@ -1,17 +1,258 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import ActionButton from "../components/ActionButton.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import Accordion from "../components/Accordion.astro";
+import heroImage from "../assets/images/dino-hero.webp";
+import rakaImage from "../assets/images/raka.webp";
+import dummyImage from "../assets/images/dummy-1.jpg";
+import ServiceCard from "../components/ServiceCard.astro";
 
+import goLogo from "../assets/images/go.webp";
+import laravelLogo from "../assets/images/laravel.webp";
+import nextjsLogo from "../assets/images/nextjs.webp";
+import reactLogo from "../assets/images/react.webp";
+import swiftLogo from "../assets/images/swift.webp";
+import unityLogo from "../assets/images/unity.webp";
+import vueLogo from "../assets/images/vue.webp";
+
+import Footer from "../components/Footer.astro";
+
+const techStacksArr = [
+  { name: "Go", image: goLogo },
+  { name: "Laravel", image: laravelLogo },
+  { name: "Next.js", image: nextjsLogo },
+  { name: "React", image: reactLogo },
+  { name: "Swift", image: swiftLogo },
+  { name: "Unity", image: unityLogo },
+  { name: "Vue", image: vueLogo },
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout>
+  <section class="flex flex-col w-full px-6 pt-6">
+    <div
+      class="w-full relative flex items-center justify-center lg:px-12 mb-16 md:mb-32 lg:mb-52"
+    >
+      <div
+        class="w-full bg-[#FDB017] relative aspect-5/2 md:aspect-3/1 rounded-2xl overflow-hidden"
+      >
+        <Image
+          src={heroImage}
+          alt="Nailong"
+          class="h-[200%] w-auto max-w-none absolute left-1/2 top-[-15%] -translate-x-1/2 object-contain"
+        />
+      </div>
+      <div
+        class="absolute left-1/2 -rotate-6 -translate-x-1/2 bottom-[-15%] font-black w-[85%] py-[6%] flex justify-center bg-white/60 backdrop-blur-md rounded-xl md:rounded-3xl border border-white/40"
+      >
+        <p
+          class="text-[#D58900]/80 text-[8vw] md:text-[8vw] lg:text-[9vw] leading-none tracking-wider"
+        >
+          PORTFOLIO
+        </p>
+      </div>
+    </div>
+    <div class="flex flex-col items-center gap-3 md:gap-6">
+      <h1 class="font-bold text-xl md:text-4xl lg:text-5xl">
+        Hi, I’m Raka Febrian
+      </h1>
+      <p class="text-md md:text-2xl lg:text-3xl leading-tight text-center mb-1">
+        Software Engineer for 3 years with hands-on experience in building
+        scalable web and mobile applications, focused on creating
+        high-performance digital products through clean architecture, intuitive
+        user experiences, and modern technologies.
+      </p>
+      <div class="flex flex-col items-center w-fit mx-auto mt-2 md:mt-4">
+        <ActionButton />
+        <div id="avatar" class="relative w-full aspect-square mt-6 md:mt-10">
+          <Image
+            src={rakaImage}
+            alt="Raka"
+            class="absolute inset-0 w-full h-full object-cover rounded-full border-4 border-[#FDB017]/20"
+          />
+          <div
+            class="absolute inset-0 rounded-full bg-black/30 pointer-events-none"
+          >
+          </div>
+          <div
+            class="bg-[#FDB017] px-3 py-1 md:px-6 md:py-3 lg:px-8 lg:py-4 rounded-full w-fit absolute -right-3 top-4 md:-right-8 md:top-8 lg:-right-10 lg:top-10 shadow-md"
+          >
+            <p
+              class="text-text-primary text-xs md:text-base lg:text-xl whitespace-nowrap"
+            >
+              Hello World!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="flex flex-col gap-6 px-6">
+    <h1 class="text-xl font-bold">Experiences</h1>
+    <div class="">
+      <p class="text-xs">2026</p>
+      <div class="ms-2">
+        <Accordion
+          title="Vocasia"
+          subtitle="Frontend | Internship (Januari - Februari)"
+        >
+          <p class="font-light text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia,
+            quisquam.
+          </p>
+        </Accordion>
+      </div>
+    </div>
+    <div class="">
+      <p class="text-xs">2025</p>
+      <div class="ms-2">
+        <Accordion
+          title="Vocasia"
+          subtitle="Frontend | Internship (Januari - Februari)"
+        >
+          <p class="font-light text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia,
+            quisquam.
+          </p>
+        </Accordion>
+        <Accordion
+          title="Vocasia"
+          subtitle="Frontend | Internship (Januari - Februari)"
+        >
+          <p class="font-light text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia,
+            quisquam.
+          </p>
+        </Accordion>
+      </div>
+    </div>
+    <div class="">
+      <p class="text-xs">2024</p>
+      <div class="ms-2">
+        <Accordion
+          title="Vocasia"
+          subtitle="Frontend | Internship (Januari - Februari)"
+        >
+          <p class="font-light text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia,
+            quisquam.
+          </p>
+        </Accordion>
+        <Accordion
+          title="Vocasia"
+          subtitle="Frontend | Internship (Januari - Februari)"
+        >
+          <p class="font-light text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia,
+            quisquam.
+          </p>
+        </Accordion>
+      </div>
+    </div>
+  </section>
+  <section class="flex flex-col gap-6 px-6 pb-6">
+    <div class="w-full flex items-center justify-between">
+      <h1 class="text-xl font-bold">Featured Works</h1>
+      <a href="#" class="text-text-orange hover:underline">See all</a>
+    </div>
+    <ProjectCard
+      image={dummyImage}
+      techStacks={[
+        "Laravel",
+        "Postgres",
+        "React",
+        "Angular",
+        "PHP",
+        "Javascript",
+      ]}
+      title="Nailong"
+      description="LMS Platform"
+      categories={["Web", "Education", "Mobile", "Freelance", "Desktop"]}
+    />
+    <ProjectCard
+      image={dummyImage}
+      techStacks={[
+        "Laravel",
+        "Postgres",
+        "React",
+        "Angular",
+        "PHP",
+        "Javascript",
+      ]}
+      title="Nailong"
+      description="LMS Platform"
+      categories={["Web", "Education", "Mobile", "Freelance", "Desktop"]}
+    />
+    <ProjectCard
+      image={dummyImage}
+      techStacks={[
+        "Laravel",
+        "Postgres",
+        "React",
+        "Angular",
+        "PHP",
+        "Javascript",
+      ]}
+      title="Nailong"
+      description="LMS Platform"
+      categories={["Web", "Education", "Mobile", "Freelance", "Desktop"]}
+    />
+  </section>
+  <section class="flex flex-col gap-6 md:gap-8 bg-bg-secondary p-6">
+    <h1 class="text-xl font-bold">Services</h1>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <ServiceCard
+        title="Web Development"
+        description="Building highly functional, fast, and secure web architectures utilizing the absolute best-performing modern frameworks."
+        techStacks={["React", "Next.Js", "Tailwind", "Laravel"]}
+      >
+        <Icon name="lucide:code" slot="icon" />
+      </ServiceCard>
+
+      <ServiceCard
+        title="Mobile Development"
+        description="Crafting responsive iOS and Android applications leveraging native code performance."
+        techStacks={["Flutter", "React Native", "Swift", "Kotlin"]}
+      >
+        <Icon name="lucide:smartphone" slot="icon" />
+      </ServiceCard>
+
+      <ServiceCard
+        title="DevOps & Cloud"
+        description="Continuous deployment, automated testing setups, and optimizing server operations."
+        techStacks={["AWS", "Docker", "Kubernetes", "CI/CD"]}
+      >
+        <Icon name="lucide:network" slot="icon" />
+      </ServiceCard>
+    </div>
+  </section>
+  <section class="flex flex-col gap-6 md:gap-8 py-6 w-full overflow-hidden">
+    <h1 class="text-xl font-bold text-center px-6">Tech Stack</h1>
+
+    <div
+      class="flex gap-6 md:gap-10 w-full overflow-x-hidden py-4"
+      data-auto-scroll
+      data-speed="50"
+    >
+      {
+        techStacksArr.map((tech) => (
+          <div class="flex-shrink-0 flex items-center justify-center w-24 h-24 p-5 rounded-2xl bg-bg-card border border-bg-secondary/50 shadow-[0_0_8px_4px_rgba(253,176,23,0.05)] transition-all duration-300 grayscale hover:grayscale-0 hover:scale-110 cursor-pointer">
+            <Image
+              src={tech.image}
+              alt={tech.name}
+              class="w-full h-full object-contain"
+            />
+          </div>
+        ))
+      }
+    </div>
+  </section>
+  <Footer />
+
+  <script>
+    import "../scripts/autoScroll";
+  </script>
+</BaseLayout>

@@ -1,0 +1,19 @@
+---
+import '../styles/global.css';
+import Navigation from '../components/Navigation.astro';
+const {title} = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{title}</title>
+</head>
+<body class="bg-bg-primary text-text-primary flex flex-col">
+    <Navigation />
+    <main class="min-h-screen w-full z-10 flex flex-col">
+        <slot />
+    </main>
+</body>
+</html>

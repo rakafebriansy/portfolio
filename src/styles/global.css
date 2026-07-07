@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@import "@fontsource/inter/index.css";
+@import "@fontsource/inter/100.css";
+@import "@fontsource/inter/300.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/700.css";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-text-primary: #4A3424;
+  --color-text-secondary: #B38F76;
+  --color-text-orange: #FF8A00;
+  --color-bg-primary: #FFFAEE;
+  --color-bg-secondary: #FFF3D4;
+  --color-bg-tertiary: #FEEBAB;
+  --color-bg-card: #FFFCF8;
+  --color-bg-orange: #FDB017;
+}

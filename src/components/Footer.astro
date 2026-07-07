@@ -1,0 +1,94 @@
+---
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import avatar from "../assets/images/avatar.webp";
+---
+
+<footer id="footer" class="w-full flex flex-col">
+  <div class="flex flex-col gap-4 w-full bg-bg-tertiary p-6">
+    <h1 class="text-xl font-bold text-center px-6">Let's Connect</h1>
+    <p class="font-light text-sm text-center">
+      I’m always interested in building meaningful digital experiences and
+      connecting with people.
+    </p>
+    <div class="flex gap-3 w-full justify-center">
+      <div class="w-10 h-10 bg-[#F6DE9D] p-1 rounded-full">
+        <Image src={avatar} alt="Avatar" />
+      </div>
+      <div class="flex flex-col items-start justify-center">
+        <p class="text-sm font-semibold">Raka Febrian Syahputra</p>
+        <p class="text-xs">Software Engineer</p>
+      </div>
+    </div>
+    <div class="flex gap-2 w-full justify-center">
+      <a
+        href="#"
+        aria-label="Email"
+        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
+      >
+        <Icon name="mdi:email" class="w-4 h-4" />
+      </a>
+      <a
+        href="#"
+        aria-label="LinkedIn"
+        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
+      >
+        <Icon name="mdi:linkedin" class="w-4 h-4" />
+      </a>
+      <a
+        href="#"
+        aria-label="Instagram"
+        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
+      >
+        <Icon name="ph:instagram-logo-fill" class="w-4 h-4" />
+      </a>
+      <a
+        href="#"
+        aria-label="GitHub"
+        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
+      >
+        <Icon name="mdi:github" class="w-4 h-4" />
+      </a>
+    </div>
+    <div
+      class="w-full max-w-2xl mx-auto bg-bg-card p-6 rounded-[2rem] flex flex-col gap-2 shadow-[0_0_8px_4px_rgba(253,176,23,0.05)] border border-bg-secondary/50"
+    >
+      <div class="flex justify-between items-start gap-4">
+        <div class="flex flex-col items-start max-w-[60%]">
+          <h2 class="text-md font-bold text-text-primary">
+            Currently Building
+          </h2>
+          <p class="text-[#B59C86] text-xs leading-relaxed">
+            experiments, bugs, ideas,<br />and late-night coding<br />sessions.
+          </p>
+        </div>
+        <div class="flex flex-col items-end text-right">
+          <h2 class="text-md font-bold text-text-primary">4.297</h2>
+          <p class="text-[#B59C86] text-xs">total contributions</p>
+        </div>
+      </div>
+      <div
+        class="w-full overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden rounded-2xl bg-white p-3 shadow-sm"
+      >
+        <img
+          src="https://ghchart.rshah.org/40c463/rakafebriansy"
+          alt="GitHub Contributions"
+          class="w-full min-w-[600px] object-cover"
+        />
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="w-full bg-bg-orange py-6 flex flex-col items-center justify-center tracking-tighter text-text-primary gap-1"
+  >
+    <div class="flex items-center gap-2 text-sm font-light">
+      <Icon name="lucide:copyright" class="w-4 h-4" />
+      <p>2026 Raka Febrian Syahputra. All Rights Served.</p>
+    </div>
+    <div class="flex items-center gap-2 text-sm font-light">
+      <Icon name="lucide:users" class="w-4 h-4" />
+      <p>120 Visitors</p>
+    </div>
+  </div>
+</footer>
