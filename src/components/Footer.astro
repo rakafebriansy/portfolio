@@ -5,76 +5,81 @@ import avatar from "../assets/images/avatar.webp";
 ---
 
 <footer id="footer" class="w-full flex flex-col">
-  <div class="flex flex-col gap-4 w-full bg-bg-tertiary p-6">
-    <h1 class="text-xl font-bold text-center px-6">Let's Connect</h1>
-    <p class="font-light text-sm text-center">
-      I’m always interested in building meaningful digital experiences and
-      connecting with people.
-    </p>
-    <div class="flex gap-3 w-full justify-center">
-      <div class="w-10 h-10 bg-[#F6DE9D] p-1 rounded-full">
-        <Image src={avatar} alt="Avatar" />
-      </div>
-      <div class="flex flex-col items-start justify-center">
-        <p class="text-sm font-semibold">Raka Febrian Syahputra</p>
-        <p class="text-xs">Software Engineer</p>
-      </div>
-    </div>
-    <div class="flex gap-2 w-full justify-center">
-      <a
-        href="#"
-        aria-label="Email"
-        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
-      >
-        <Icon name="mdi:email" class="w-4 h-4" />
-      </a>
-      <a
-        href="#"
-        aria-label="LinkedIn"
-        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
-      >
-        <Icon name="mdi:linkedin" class="w-4 h-4" />
-      </a>
-      <a
-        href="#"
-        aria-label="Instagram"
-        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
-      >
-        <Icon name="ph:instagram-logo-fill" class="w-4 h-4" />
-      </a>
-      <a
-        href="#"
-        aria-label="GitHub"
-        class="w-7 h-7 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm"
-      >
-        <Icon name="mdi:github" class="w-4 h-4" />
-      </a>
-    </div>
-    <div
-      class="w-full max-w-2xl mx-auto bg-bg-card p-6 rounded-[2rem] flex flex-col gap-2 shadow-[0_0_8px_4px_rgba(253,176,23,0.05)] border border-bg-secondary/50"
-    >
-      <div class="flex justify-between items-start gap-4">
-        <div class="flex flex-col items-start max-w-[60%]">
-          <h2 class="text-md font-bold text-text-primary">
-            Currently Building
-          </h2>
-          <p class="text-[#B59C86] text-xs leading-relaxed">
-            experiments, bugs, ideas,<br />and late-night coding<br />sessions.
-          </p>
+  <div class="flex flex-col md:flex-row gap-8 w-full bg-bg-tertiary p-6 md:p-12 items-center md:items-start justify-between">
+    <div class="flex flex-col gap-4 w-full md:w-1/2 items-center md:items-start">
+      <h1 class="text-xl md:text-3xl font-bold text-center md:text-left px-6 md:px-0">Let's Connect</h1>
+      <p class="font-light text-sm md:text-base lg:text-lg text-center md:text-left">
+        I’m always interested in building meaningful digital experiences and
+        connecting with people.
+      </p>
+      <div class="flex gap-3 w-full justify-center md:justify-start">
+        <div class="w-10 h-10 md:w-12 md:h-12 lg:w-16 lg:h-16 bg-[#F6DE9D] p-1 md:p-1.5 lg:p-2 rounded-full shrink-0">
+          <Image src={avatar} alt="Avatar" />
         </div>
-        <div class="flex flex-col items-end text-right">
-          <h2 class="text-md font-bold text-text-primary">4.297</h2>
-          <p class="text-[#B59C86] text-xs">total contributions</p>
+        <div class="flex flex-col items-start justify-center">
+          <p class="text-sm md:text-base lg:text-lg font-semibold">Raka Febrian Syahputra</p>
+          <p class="text-xs md:text-sm lg:text-base">Software Engineer</p>
         </div>
       </div>
+      <div class="flex gap-2 w-full justify-center md:justify-start">
+        <a
+          href="#"
+          aria-label="Email"
+          class="w-7 h-7 md:w-10 md:h-10 lg:w-12 lg:h-12 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm shrink-0"
+        >
+          <Icon name="mdi:email" class="w-4 h-4 md:w-5 md:h-5 lg:w-6 lg:h-6" />
+        </a>
+        <a
+          href="#"
+          aria-label="LinkedIn"
+          class="w-7 h-7 md:w-10 md:h-10 lg:w-12 lg:h-12 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm shrink-0"
+        >
+          <Icon name="mdi:linkedin" class="w-4 h-4 md:w-5 md:h-5 lg:w-6 lg:h-6" />
+        </a>
+        <a
+          href="#"
+          aria-label="Instagram"
+          class="w-7 h-7 md:w-10 md:h-10 lg:w-12 lg:h-12 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm shrink-0"
+        >
+          <Icon name="ph:instagram-logo-fill" class="w-4 h-4 md:w-5 md:h-5 lg:w-6 lg:h-6" />
+        </a>
+        <a
+          href="#"
+          aria-label="GitHub"
+          class="w-7 h-7 md:w-10 md:h-10 lg:w-12 lg:h-12 flex items-center justify-center bg-bg-primary rounded-full text-text-orange hover:scale-110 hover:bg-text-orange hover:text-white transition-all shadow-sm shrink-0"
+        >
+          <Icon name="mdi:github" class="w-4 h-4 md:w-5 md:h-5 lg:w-6 lg:h-6" />
+        </a>
+      </div>
+    </div>
+    
+    <div class="w-full md:w-1/2 flex justify-center md:justify-end">
       <div
-        class="w-full overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden rounded-2xl bg-white p-3 shadow-sm"
+        class="w-full max-w-2xl bg-bg-card p-6 rounded-[2rem] flex flex-col gap-2 shadow-[0_0_8px_4px_rgba(253,176,23,0.05)] border border-bg-secondary/50"
       >
-        <img
-          src="https://ghchart.rshah.org/40c463/rakafebriansy"
-          alt="GitHub Contributions"
-          class="w-full min-w-[600px] object-cover"
-        />
+        <div class="flex justify-between items-start gap-4">
+          <div class="flex flex-col items-start max-w-[60%]">
+            <h2 class="text-md font-bold text-text-primary">
+              Currently Building
+            </h2>
+            <p class="text-[#B59C86] text-xs leading-relaxed">
+              experiments, bugs, ideas,<br />and late-night coding<br />sessions.
+            </p>
+          </div>
+          <div class="flex flex-col items-end text-right">
+            <h2 class="text-md font-bold text-text-primary">4.297</h2>
+            <p class="text-[#B59C86] text-xs">total contributions</p>
+          </div>
+        </div>
+        <div
+          class="w-full overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden rounded-2xl bg-white p-3 shadow-sm"
+        >
+          <img
+            src="https://ghchart.rshah.org/40c463/rakafebriansy"
+            alt="GitHub Contributions"
+            class="w-full min-w-[600px] object-cover"
+          />
+        </div>
       </div>
     </div>
   </div>

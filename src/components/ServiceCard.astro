@@ -11,7 +11,7 @@ const { title, description, techStacks } = Astro.props;
 ---
 
 <div
-    class="bg-bg-card p-6 md:p-8 rounded-[2rem] flex flex-col shadow-[0_0_8px_4px_rgba(253,176,23,0.1)] border border-bg-secondary/50"
+    class="bg-bg-card p-6 md:p-8 rounded-4xl flex flex-col h-full w-full shadow-[0_0_8px_4px_rgba(253,176,23,0.1)] border border-bg-secondary/50"
 >
     <div
         class="w-12 h-12 mb-2 bg-bg-primary rounded-xl flex items-center justify-center text-text-orange *:w-6 *:h-6"
@@ -30,7 +30,7 @@ const { title, description, techStacks } = Astro.props;
     </p>
 
     <div
-        class="flex items-end justify-between gap-3 mt-3 pt-2 border-t border-amber-500/10"
+        class="flex items-end justify-between gap-3 mt-auto pt-4 border-t border-amber-500/10"
     >
         <p class="text-[0.6rem] leading-relaxed font-light line-clamp-2 flex-1">
             {techStacks.join(" • ")}
